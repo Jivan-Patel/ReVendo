@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "ReVendo",
+    "slug": "revendo",
+    "scheme": "revendo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/test_logo.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "description": "ReVendo — best overall marketplace identity.",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/test_logo.png",
+        "backgroundColor": "#e63c4b"
+      },
+      "package": "com.revendo.marketplace"
+    },
+    "web": {
+      "favicon": "./assets/test_logo.png",
+      "name": "ReVendo — best overall marketplace identity.",
+      "shortName": "ReVendo"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "cover",
+          "backgroundColor": "#e63c4b"
+        }
+      ],
+      "expo-notifications",
+      "expo-secure-store",
+      "@bugsnag/plugin-expo-eas-sourcemaps",
+      "expo-font",
+      "expo-router"
+    ],
+    "extra": {
+      "bugsnag": {
+        "apiKey": "9309e645bca4c80e4943f78dae8a5efd"
+      },
+      "eas": {
+        "projectId": "c204fa39-30ad-4e64-833c-06627deca627"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "owner": "patel-jivan"
+  }
+}
