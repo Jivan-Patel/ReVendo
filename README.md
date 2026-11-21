@@ -19,6 +19,14 @@ Designed for both performance and user experience, ReVendo features instant keyw
 
 ---
 
+## 🔗 Live Links & Demo
+
+- **📱 Android APK (EAS Build)**: [Download APK](https://expo.dev/accounts/patel-jivan/projects/revendo/builds/08a0d2f0-ff7b-4586-aba1-cad3f894d715)
+- **🌐 Live Backend API (Render)**: [https://revendo-hbx9.onrender.com](https://revendo-hbx9.onrender.com)
+- **🎥 Demo Video**: [Watch on YouTube](https://youtu.be/n8-vQnj5dwg)
+
+---
+
 ## ✨ Features
 
 - **📸 Multi-Image Listings & Sharp Optimization**: Upload multiple photos per listing. High-resolution images are automatically resized and compressed on the backend using `sharp` to provide fast load times and optimized thumbnails.
